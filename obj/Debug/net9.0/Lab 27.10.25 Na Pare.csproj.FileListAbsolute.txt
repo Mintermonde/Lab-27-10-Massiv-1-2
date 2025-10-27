@@ -1,0 +1,14 @@
+C:\Users\h123\source\repos\Lab 27.10.25 Na Pare\Lab 27.10.25 Na Pare\bin\Debug\net9.0\Lab 27.10.25 Na Pare.exe
+C:\Users\h123\source\repos\Lab 27.10.25 Na Pare\Lab 27.10.25 Na Pare\bin\Debug\net9.0\Lab 27.10.25 Na Pare.deps.json
+C:\Users\h123\source\repos\Lab 27.10.25 Na Pare\Lab 27.10.25 Na Pare\bin\Debug\net9.0\Lab 27.10.25 Na Pare.runtimeconfig.json
+C:\Users\h123\source\repos\Lab 27.10.25 Na Pare\Lab 27.10.25 Na Pare\bin\Debug\net9.0\Lab 27.10.25 Na Pare.dll
+C:\Users\h123\source\repos\Lab 27.10.25 Na Pare\Lab 27.10.25 Na Pare\bin\Debug\net9.0\Lab 27.10.25 Na Pare.pdb
+C:\Users\h123\source\repos\Lab 27.10.25 Na Pare\Lab 27.10.25 Na Pare\obj\Debug\net9.0\Lab 27.10.25 Na Pare.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\h123\source\repos\Lab 27.10.25 Na Pare\Lab 27.10.25 Na Pare\obj\Debug\net9.0\Lab 27.10.25 Na Pare.AssemblyInfoInputs.cache
+C:\Users\h123\source\repos\Lab 27.10.25 Na Pare\Lab 27.10.25 Na Pare\obj\Debug\net9.0\Lab 27.10.25 Na Pare.AssemblyInfo.cs
+C:\Users\h123\source\repos\Lab 27.10.25 Na Pare\Lab 27.10.25 Na Pare\obj\Debug\net9.0\Lab 27.10.25 Na Pare.csproj.CoreCompileInputs.cache
+C:\Users\h123\source\repos\Lab 27.10.25 Na Pare\Lab 27.10.25 Na Pare\obj\Debug\net9.0\Lab 27.10.25 Na Pare.dll
+C:\Users\h123\source\repos\Lab 27.10.25 Na Pare\Lab 27.10.25 Na Pare\obj\Debug\net9.0\refint\Lab 27.10.25 Na Pare.dll
+C:\Users\h123\source\repos\Lab 27.10.25 Na Pare\Lab 27.10.25 Na Pare\obj\Debug\net9.0\Lab 27.10.25 Na Pare.pdb
+C:\Users\h123\source\repos\Lab 27.10.25 Na Pare\Lab 27.10.25 Na Pare\obj\Debug\net9.0\Lab 27.10.25 Na Pare.genruntimeconfig.cache
+C:\Users\h123\source\repos\Lab 27.10.25 Na Pare\Lab 27.10.25 Na Pare\obj\Debug\net9.0\ref\Lab 27.10.25 Na Pare.dll
